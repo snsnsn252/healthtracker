@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Env files
+.env
+
+
+# Logs
+*.log
+flask_stdout.log
+
+# OS
+.DS_Store 

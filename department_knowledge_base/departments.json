@@ -1,0 +1,62 @@
+[
+    {
+      "department": "Cardiology",
+      "description": "Manages diseases of the heart and blood vessels. See this department for symptoms like chest pain, high blood pressure (hypertension), palpitations (irregular heartbeat), shortness of breath, dizziness, and fainting spells. Common conditions include coronary artery disease, heart failure, and arrhythmias.",
+      "keywords": "heart attack, hypertension, chest pain, arrhythmia, palpitation, heart failure"
+    },
+    {
+      "department": "Pulmonology",
+      "description": "Deals with diseases involving the respiratory tract. Consult a pulmonologist for symptoms such as persistent cough, difficulty breathing, wheezing, coughing up blood, and chronic chest congestion. Common conditions are asthma, pneumonia, bronchitis, COPD, and lung cancer.",
+      "keywords": "asthma, pneumonia, cough, breathing difficulty, COPD, lungs"
+    },
+    {
+      "department": "Gastroenterology",
+      "description": "Focuses on the digestive system and its disorders, including the esophagus, stomach, intestines, liver, gallbladder, and pancreas. Seek help for symptoms like abdominal pain, bloating, diarrhea, constipation, heartburn (acid reflux), vomiting, blood in stool, and jaundice (yellowing of the skin).",
+      "keywords": "stomach ache, diarrhea, constipation, acid reflux, ulcer, liver, digestion"
+    },
+    {
+      "department": "Neurology",
+      "description": "Treats disorders of the nervous system, including the brain, spinal cord, and nerves. Appropriate for symptoms such as severe headaches or migraines, seizures, dizziness or vertigo, numbness or tingling, weakness or paralysis, memory problems, and movement issues like tremors.",
+      "keywords": "migraine, headache, seizure, stroke, dementia, Parkinson's, numbness"
+    },
+    {
+      "department": "Endocrinology",
+      "description": "Specializes in hormone-related diseases and metabolic disorders. This includes conditions like diabetes, thyroid problems (hyperthyroidism, hypothyroidism), and osteoporosis. Symptoms can include excessive thirst or urination, unexplained weight changes, fatigue, goiters (neck swelling), and hot flashes.",
+      "keywords": "diabetes, thyroid, hormone, metabolism, osteoporosis, weight change"
+    },
+    {
+      "department": "Dermatology",
+      "description": "Concerned with diseases of the skin, hair, and nails. Visit a dermatologist for issues like acne, eczema, psoriasis, mysterious rashes, moles or skin growths, hair loss, and skin infections.",
+      "keywords": "rash, acne, eczema, psoriasis, mole, skin cancer, hair loss"
+    },
+    {
+      "department": "Orthopedics",
+      "description": "Deals with conditions involving the musculoskeletal system (bones, joints, ligaments, tendons, muscles). Go here for bone fractures, joint pain (e.g., knee or hip pain), arthritis, sports injuries, back pain, and sprains.",
+      "keywords": "broken bone, fracture, joint pain, arthritis, back pain, sports injury"
+    },
+    {
+      "department": "Urology",
+      "description": "Focuses on the health of the urinary system (kidneys, bladder, ureters, urethra) in both males and females, and the male reproductive system. Symptoms include painful urination, blood in urine, frequent urination, incontinence, and kidney stones.",
+      "keywords": "kidney stone, bladder, prostate, urinary tract infection (UTI), incontinence"
+    },
+    {
+      "department": "Otolaryngology (ENT)",
+      "description": "Specializes in conditions of the Ear, Nose, and Throat. Consult an ENT specialist for hearing loss, ear infections, sinus problems, tonsillitis, persistent sore throat, nasal congestion, and issues with balance (vertigo).",
+      "keywords": "sinus, sore throat, ear infection, hearing loss, tonsillitis, allergy"
+    },
+    {
+      "department": "General Practice / Family Medicine",
+      "description": "Provides comprehensive primary care for all ages. This is the first point of contact for non-emergency issues, routine check-ups, vaccinations, and managing chronic conditions. They can treat common illnesses like colds, flu, and minor infections, and refer you to a specialist when needed.",
+      "keywords": "check-up, primary care, general illness, flu, cold, vaccination, referral"
+    },
+    {
+      "department": "Emergency Medicine",
+      "description": "For urgent, life-threatening conditions that require immediate medical attention. Go to the Emergency Room (ER) for severe chest pain, difficulty breathing, major injuries or trauma, uncontrolled bleeding, sudden severe pain, stroke symptoms (e.g., face drooping, arm weakness), or loss of consciousness.",
+      "keywords": "emergency, urgent, trauma, severe pain, accident, life-threatening"
+    },
+    {
+      "department": "Psychiatry",
+      "description": "Deals with the diagnosis, prevention, and treatment of mental health disorders. Seek help for conditions like depression, anxiety, panic attacks, bipolar disorder, schizophrenia, and obsessive-compulsive disorder (OCD). They can provide therapy and prescribe medication.",
+      "keywords": "depression, anxiety, mental health, stress, bipolar, therapy, medication"
+    }
+  ]
